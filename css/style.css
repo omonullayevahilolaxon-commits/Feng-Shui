@@ -1,0 +1,475 @@
+@import url("./fonts.css");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: "Share Tech Mono", sans-serif;
+    background: #F9F8F4;
+    color: #242424;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.header {
+    background: #F9F8F4;
+}
+
+.header__nav {
+    display: flex;
+    height: 75px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+}
+
+.header__nav-list {
+    display: flex;
+    gap: 120px;
+    align-items: center;
+    list-style: none;
+}
+
+.header__nav-list_item-link {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+}
+
+.header__nav-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.header__nav-icons img {
+    width: 24px;
+    height: 24px;
+}
+
+.banner {
+    background: url("../img/background.svg") no-repeat center / cover;
+    height: 732px;
+}
+
+.banner_wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.banner_title {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 74px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    color: #EEEEEE;
+}
+
+.banner_text {
+    max-width: 984px;
+    width: 100%;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    margin-bottom: 60px;
+    color: #EEEEEE;
+}
+
+.banner_btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 264px;
+    height: 80px;
+    background: transparent;
+    border: 2px solid #EEEEEE;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #EEEEEE;
+}
+
+.shop {
+    padding: 55px 0;
+    background: #F9F8F4;
+}
+
+.shop_main {
+    margin-bottom: 30px;
+}
+
+.shop_title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    text-transform: uppercase;
+    color: #242424;
+}
+
+.shop_title::after {
+    content: "";
+    width: 70px;
+    height: 1px;
+    margin-left: 15px;
+    background: #242424;
+}
+
+.shop_subtitle {
+    margin-bottom: 20px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+}
+
+.shop_text {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #6C6C6C;
+}
+
+.shop_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 400px 400px;
+    gap: 24px;
+}
+
+.shop_card {
+    position: relative;
+    overflow: hidden;
+}
+
+.shop_card:nth-child(3) {
+    grid-column: 2;
+    grid-row: 1 / 3;
+}
+
+.shop_card_image {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.shop_card_image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 30px;
+    background: #242424;
+    color: #F9F8F4;
+    font-size: 16px;
+}
+
+.shop_card_title {
+    position: absolute;
+    left: 12px;
+    bottom: 157px;
+    color: #F9F8F4;
+    font-family: "Share Tech Mono", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.shop_card_info {
+    position: absolute;
+    left: 12px;
+    bottom: 119px;
+    color: #F9F8F4;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.shop_card_color {
+    position: absolute;
+    left: 12px;
+    bottom: 91px;
+    color: #F9F8F4;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.shop_card_price {
+    position: absolute;
+    left: 12px;
+    bottom: 24px;
+    color: #F9F8F4;
+    font-size: 24px;
+}
+
+.bestsellers {
+    padding: 45px 0 55px;
+    background: #F9F8F4;
+}
+
+.bestsellers_title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    text-transform: uppercase;
+    color: #242424;
+}
+
+.bestsellers_title::after {
+    content: "";
+    width: 70px;
+    height: 1px;
+    margin-left: 15px;
+    background: #242424;
+}
+
+.bestsellers_text {
+    margin-bottom: 20px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+}
+
+.bestsellers_sub {
+    margin-bottom: 30px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #6C6C6C;
+}
+
+.bestsellers_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 500px 500px;
+    gap: 24px;
+}
+
+.product_card {
+    position: relative;
+    overflow: hidden;
+}
+
+.product_card_image {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.product_card_image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.product_card_icons {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    gap: 8px;
+}
+
+.product_card_icons a {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F9F8F4;
+}
+
+.product_card_icons img {
+    width: 16px;
+    height: 16px;
+}
+
+.product_card_title {
+    position: absolute;
+    left: 12px;
+    bottom: 257px;
+    color: #F9F8F4;
+    font-family: "Share Tech Mono", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.product_card_info {
+    position: absolute;
+    left: 12px;
+    bottom: 219px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #F9F8F4;
+}
+
+.product_card_inf {
+    position: absolute;
+    left: 12px;
+    bottom: 191px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #F9F8F4;
+}
+
+.product_card_price {
+    position: absolute;
+    left: 12px;
+    bottom: 124px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #F9F8F4;
+}
+
+.buy_btn {
+    position: absolute;
+    left: 12px;
+    bottom: 24px;
+    width: 200px;
+    height: 80px;
+    border: none;
+    background: #F9F8F4;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.about {
+    padding: 40px 0 55px;
+    background: #F9F8F4;
+}
+
+.about_title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    text-transform: uppercase;
+    color: #242424;
+}
+
+.about_title::after {
+    content: "";
+    width: 70px;
+    height: 1px;
+    margin-left: 15px;
+    background: #242424;
+}
+
+.about_subtitle {
+    margin-bottom: 20px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+}
+
+.about_text {
+    margin-bottom: 30px;
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #6C6C6C;
+}
+
+.about_image {
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+}
+
+.about_image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.footer {
+    background: #F9F8F4;
+    border-top: 2px solid #242424;
+}
+
+.footer__nav {
+    display: flex;
+    height: 100px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__nav-list {
+    display: flex;
+    gap: 120px;
+    align-items: center;
+    list-style: none;
+}
+
+.footer__nav-list_item-link {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+}
+
+.footer__nav-social {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-social-label {
+    font-family: "Share Tech Mono", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: #242424;
+    margin-bottom: 20px;
+}
+
+.footer__nav-icons {
+    display: flex;
+    gap: 40px;
+}
+
+.footer__nav-icons img {
+    width: 24px;
+    height: 24px;
+}

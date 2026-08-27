@@ -1,0 +1,581 @@
+@media (max-width: 992px) {
+
+    .container {
+        padding: 0 20px;
+    }
+
+    .header__nav-list {
+        gap: 60px;
+    }
+
+    .header__nav-list_item-link {
+        font-size: 18px;
+    }
+
+    .banner {
+        height: 600px;
+    }
+
+    .banner_title {
+        font-size: 55px;
+    }
+
+    .banner_text {
+        font-size: 18px;
+    }
+
+    .banner_btn {
+        width: 200px;
+        height: 60px;
+        font-size: 18px;
+    }
+
+    .shop_title {
+        font-size: 32px;
+    }
+
+    .shop_subtitle {
+        font-size: 20px;
+    }
+
+    .shop_text {
+        font-size: 14px;
+    }
+
+    .shop_grid {
+        grid-template-rows: 300px 300px;
+        gap: 18px;
+    }
+
+    .shop_card_title {
+        font-size: 18px;
+        bottom: 120px;
+    }
+
+    .shop_card_info {
+        font-size: 13px;
+        bottom: 90px;
+    }
+
+    .shop_card_color {
+        font-size: 13px;
+        bottom: 65px;
+    }
+
+    .shop_card_price {
+        font-size: 18px;
+        bottom: 18px;
+    }
+
+    .bestsellers_title {
+        font-size: 32px;
+    }
+
+    .bestsellers_text {
+        font-size: 20px;
+    }
+
+    .bestsellers_sub {
+        font-size: 14px;
+    }
+
+    .bestsellers_grid {
+        grid-template-rows: 400px 400px;
+        gap: 18px;
+    }
+
+    .product_card_title {
+        font-size: 18px;
+        bottom: 200px;
+    }
+
+    .product_card_info {
+        font-size: 13px;
+        bottom: 165px;
+    }
+
+    .product_card_inf {
+        font-size: 13px;
+        bottom: 140px;
+    }
+
+    .product_card_price {
+        font-size: 18px;
+        bottom: 90px;
+    }
+
+    .buy_btn {
+        width: 150px;
+        height: 55px;
+        font-size: 18px;
+    }
+
+    .about_title {
+        font-size: 32px;
+    }
+
+    .about_subtitle {
+        font-size: 20px;
+    }
+
+    .about_text {
+        font-size: 14px;
+    }
+
+    .about_image {
+        height: 450px;
+    }
+
+    .footer__nav-list {
+        gap: 60px;
+    }
+
+    .footer__nav-list_item-link {
+        font-size: 18px;
+    }
+
+    .footer-social-label {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .header__nav {
+        height: 65px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .header__nav-list {
+        gap: 25px;
+    }
+
+    .header__nav-list_item-link {
+        font-size: 14px;
+    }
+
+    .header__nav-icons {
+        gap: 10px;
+    }
+
+    .header__nav-icons img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .banner {
+        height: 500px;
+    }
+
+    .banner_title {
+        font-size: 40px;
+        margin-bottom: 25px;
+    }
+
+    .banner_text {
+        font-size: 14px;
+        margin-bottom: 35px;
+    }
+
+    .banner_btn {
+        width: 160px;
+        height: 50px;
+        font-size: 15px;
+    }
+
+    .shop {
+        padding: 40px 0;
+    }
+
+    .shop_title {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .shop_subtitle {
+        font-size: 17px;
+    }
+
+    .shop_text {
+        font-size: 12px;
+    }
+
+    .shop_grid {
+        gap: 12px;
+        grid-template-rows: 250px 250px;
+    }
+
+    .shop_card_title {
+        font-size: 14px;
+        bottom: 90px;
+    }
+
+    .shop_card_info {
+        font-size: 10px;
+        bottom: 65px;
+    }
+
+    .shop_card_color {
+        font-size: 10px;
+        bottom: 45px;
+    }
+
+    .shop_card_price {
+        font-size: 14px;
+        bottom: 15px;
+    }
+
+    .badge {
+        width: 50px;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    .bestsellers {
+        padding: 40px 0;
+    }
+
+    .bestsellers_title {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .bestsellers_text {
+        font-size: 17px;
+    }
+
+    .bestsellers_sub {
+        font-size: 12px;
+    }
+
+    .bestsellers_grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+        gap: 15px;
+    }
+
+    .product_card_image {
+        height: auto;
+    }
+
+    .product_card_image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .product_card_title {
+        position: static;
+        margin-top: 10px;
+        font-size: 14px;
+    }
+
+    .product_card_info {
+        position: static;
+        margin-top: 5px;
+        font-size: 10px;
+    }
+
+    .product_card_inf {
+        position: static;
+        margin-top: 3px;
+        font-size: 10px;
+    }
+
+    .product_card_price {
+        position: static;
+        margin-top: 8px;
+        font-size: 14px;
+    }
+
+    .buy_btn {
+        position: static;
+        margin-top: 5px;
+        width: 100px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .about {
+        padding: 40px 0;
+    }
+
+    .about_title {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+
+    .about_subtitle {
+        font-size: 17px;
+    }
+
+    .about_text {
+        font-size: 12px;
+    }
+
+    .about_image {
+        height: 350px;
+    }
+
+    .footer__nav {
+        height: auto;
+        padding: 30px 0;
+    }
+
+    .footer__nav-list {
+        gap: 25px;
+    }
+
+    .footer__nav-list_item-link {
+        font-size: 14px;
+    }
+
+    .footer-social-label {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .footer__nav-icons {
+        gap: 20px;
+    }
+
+    .footer__nav-icons img {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 0 12px;
+    }
+
+    .header__nav {
+        height: 55px;
+    }
+
+    .logo {
+        font-size: 15px;
+    }
+
+    .header__nav-list {
+        gap: 10px;
+    }
+
+    .header__nav-list_item-link {
+        font-size: 9px;
+    }
+
+    .header__nav-icons {
+        gap: 5px;
+    }
+
+    .header__nav-icons img {
+        width: 16px;
+        height: 16px;
+    }
+
+    .banner {
+        height: 450px;
+    }
+
+    .banner_title {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .banner_text {
+        font-size: 11px;
+        line-height: 1.5;
+        margin-bottom: 30px;
+    }
+
+    .banner_btn {
+        width: 120px;
+        height: 42px;
+        font-size: 12px;
+    } 
+
+    .shop {
+        padding: 35px 0;
+    }
+
+    .shop_title {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .shop_subtitle {
+        font-size: 13px;
+    }
+
+    .shop_text {
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+    .shop_grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 12px;
+    }
+
+    .shop_card {
+        height: 280px;
+    }
+
+    .shop_card:nth-child(3) {
+        grid-column: 1;
+        grid-row: 3;
+        height: 350px;
+    }
+
+    .shop_card_title {
+        font-size: 12px;
+        bottom: 85px;
+    }
+
+    .shop_card_info {
+        font-size: 9px;
+        bottom: 62px;
+    }
+
+    .shop_card_color {
+        font-size: 9px;
+        bottom: 45px;
+    }
+
+    .shop_card_price {
+        font-size: 12px;
+        bottom: 12px;
+    }
+
+    .badge {
+        width: 45px;
+        height: 24px;
+        font-size: 10px;
+    }
+
+    .bestsellers {
+        padding: 35px 0;
+    }
+
+    .bestsellers_title {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .bestsellers_text {
+        font-size: 13px;
+    }
+
+    .bestsellers_sub {
+        font-size: 9px;
+    }
+
+    .bestsellers_grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 8px;
+    }
+
+    .product_card_title {
+        font-size: 11px;
+    }
+
+    .product_card_info {
+        font-size: 8px;
+    }
+
+    .product_card_inf {
+        font-size: 8px;
+    }
+
+    .product_card_price {
+        font-size: 11px;
+    }
+
+    .buy_btn {
+        width: 80px;
+        height: 32px;
+        font-size: 10px;
+    }
+
+    .product_card_icons {
+        top: 5px;
+        right: 5px;
+        gap: 4px;
+    }
+
+    .product_card_icons a {
+        width: 25px;
+        height: 25px;
+    }
+
+    .product_card_icons img {
+        width: 12px;
+        height: 12px;
+    }
+
+    .about {
+        padding: 35px 0;
+    }
+
+    .about_title {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .about_subtitle {
+        font-size: 13px;
+    }
+
+    .about_text {
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+    .about_image {
+        height: 200px;
+    }
+
+    .footer__nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 30px 0;
+    }
+
+    .footer__nav-list {
+        gap: 15px;
+    }
+
+    .footer__nav-list_item-link {
+        font-size: 9px;
+    }
+
+    .footer__nav-social {
+        align-items: center;
+    }
+
+    .footer-social-label {
+        font-size: 10px;
+    }
+
+    .footer__nav-icons {
+        gap: 15px;
+    }
+
+    .footer__nav-icons img {
+        width: 16px;
+        height: 16px;
+    }
+}
